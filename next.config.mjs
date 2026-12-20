@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  basePath: '/digital-marketing-portfolio',
+  trailingSlash: true,
   typescript: {
     ignoreBuildErrors: true,
   },
