@@ -141,7 +141,7 @@ export function Hero() {
               className="relative h-full w-full"
             >
               <Image
-                src={profile.portrait.src || "/placeholder.svg"}
+                src={profile.portrait.src || "/digital-marketing-portfolio/placeholder.svg"}
                 alt={profile.portrait.alt}
                 width={profile.portrait.width}
                 height={profile.portrait.height}

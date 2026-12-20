@@ -89,7 +89,7 @@ function Lightbox({
             className="flex max-h-full w-full max-w-6xl flex-col items-center gap-4"
           >
             <Image
-              src={item.src || "/placeholder.svg"}
+              src={item.src || "/digital-marketing-portfolio/placeholder.svg"}
               alt={item.alt}
               width={item.width}
               height={item.height}
@@ -191,7 +191,7 @@ export function GalleryGrid({
             aria-label={`Open image: ${item.alt}`}
           >
             <Image
-              src={item.src || "/placeholder.svg"}
+              src={item.src || "/digital-marketing-portfolio/placeholder.svg"}
               alt=""
               fill
               loading="lazy"

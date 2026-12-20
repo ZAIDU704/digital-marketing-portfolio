@@ -142,7 +142,7 @@ export function CategorySection({ category, index }: { category: Category; index
               >
                 <motion.div style={{ y: imageY }} className="absolute -inset-y-[7%] inset-x-0">
                   <Image
-                    src={category.cover.src || "/placeholder.svg"}
+                    src={category.cover.src || "/digital-marketing-portfolio/placeholder.svg"}
                     alt={category.cover.alt}
                     fill
                     sizes="(min-width: 1024px) 58vw, 100vw"

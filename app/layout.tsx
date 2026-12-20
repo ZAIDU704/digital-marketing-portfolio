@@ -34,19 +34,19 @@ export const metadata: Metadata = {
     title,
     description,
     type: 'profile',
-    images: [{ url: '/portfolio/digital-marketing-cover.png', width: 2720, height: 1530 }],
+    images: [{ url: '/digital-marketing-portfolio/portfolio/digital-marketing-cover.png', width: 2720, height: 1530 }],
   },
   twitter: {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/portfolio/digital-marketing-cover.png'],
+    images: ['/digital-marketing-portfolio/portfolio/digital-marketing-cover.png'],
   },
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
       { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/digital-marketing-portfolio/icon.svg', type: 'image/svg+xml' },
     ],
     apple: '/apple-icon.png',
   },

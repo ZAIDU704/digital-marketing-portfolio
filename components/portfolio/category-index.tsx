@@ -51,7 +51,7 @@ function TiltCard({ category, featured, index }: { category: Category; featured:
       >
         <div className="relative aspect-16/9 overflow-hidden">
           <Image
-            src={category.cover.src || "/placeholder.svg"}
+            src={category.cover.src || "/digital-marketing-portfolio/placeholder.svg"}
             alt=""
             fill
             sizes={featured ? '(min-width: 768px) 66vw, 100vw' : '(min-width: 768px) 33vw, 100vw'}

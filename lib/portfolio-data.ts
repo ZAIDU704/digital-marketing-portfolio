@@ -49,7 +49,7 @@ export const profile = {
     'I combine digital creativity, marketing knowledge and technical skills to create meaningful digital experiences, visual content and practical technology solutions.',
   portrait: {
     // Supplied profile photograph (original filename preserved)
-    src: '/portfolio/Zaid2.png',
+    src: '/digital-marketing-portfolio/portfolio/Zaid2.png',
     alt: 'Portrait of Bilal Ahmad Dar wearing tinted glasses and a quilted vest, looking to the side',
     width: 1024,
     height: 1280,
@@ -83,12 +83,12 @@ export const categories: Category[] = [
     ],
     variant: 'marketing',
     cover: {
-      src: '/portfolio/digital-marketing-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/digital-marketing-cover.png',
       alt: 'Digital Marketing cover: Bilal beside holographic Google Ads and Meta Ads dashboards with a conversion funnel',
       ...COVER,
     },
     video: {
-      src: '/portfolio/digital-marketing-video.mp4',
+      src: '/digital-marketing-portfolio/portfolio/digital-marketing-video.mp4',
       title: 'Digital marketing showcase',
       width: 1280,
       height: 720,
@@ -115,7 +115,7 @@ export const categories: Category[] = [
     ],
     variant: 'design',
     cover: {
-      src: '/portfolio/graphic-design-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/graphic-design-cover.png',
       alt: 'Graphic & Creative Design cover: Bilal in a hood surrounded by posters, branding mockups and photo-editing panels',
       ...COVER,
     },
@@ -141,12 +141,12 @@ export const categories: Category[] = [
     ],
     variant: 'video',
     cover: {
-      src: '/portfolio/video-editing-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/video-editing-cover.png',
       alt: 'Video Editing & Content Creation cover: Bilal in a green hoodie in front of dual editing monitors',
       ...COVER,
     },
     video: {
-      src: '/portfolio/video-editing-video.mp4',
+      src: '/digital-marketing-portfolio/portfolio/video-editing-video.mp4',
       title: 'Video editing showcase',
       width: 1280,
       height: 720,
@@ -174,7 +174,7 @@ export const categories: Category[] = [
     variant: 'web',
     cover: {
       // Supplied as "Create_web_development_portfolio…_a1253112.png"; saved under the expected category filename
-      src: '/portfolio/web-development-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/web-development-cover.png',
       alt: 'Web Development & Technical Skills cover: browser windows, code snippets and a GitHub contribution graph beside Bilal',
       ...COVER,
     },
@@ -199,7 +199,7 @@ export const categories: Category[] = [
     ],
     variant: 'security',
     cover: {
-      src: '/portfolio/cybersecurity-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/cybersecurity-cover.png',
       alt: 'Cybersecurity Fundamentals cover: Bilal standing in a security operations room with wall-mounted monitors',
       ...COVER,
     },
@@ -224,7 +224,7 @@ export const categories: Category[] = [
     ],
     variant: 'ai',
     cover: {
-      src: '/portfolio/ai-automation-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/ai-automation-cover.png',
       alt: 'AI & Automation cover: Bilal surrounded by a glowing neural network, generative image panels and workflow diagrams',
       ...COVER,
     },
@@ -250,7 +250,7 @@ export const categories: Category[] = [
     ],
     variant: 'operations',
     cover: {
-      src: '/portfolio/computer-operations-cover.png',
+      src: '/digital-marketing-portfolio/portfolio/computer-operations-cover.png',
       alt: 'Computer & Office Operations cover: Bilal typing at a workstation with spreadsheet and system dashboards',
       ...COVER,
     },
